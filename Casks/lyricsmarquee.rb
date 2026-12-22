@@ -1,9 +1,9 @@
 cask "lyricsmarquee" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.0"
-  sha256 arm:   "8fb1e123ab12c0647655e9065a6d945397ca5ca59154ee81cfb0a5b31dc02ed9",
-         intel: "ed770266a9257758fb1e36643d1c50aceb9147408d007c25cf3e85b984e8d4d5"
+  version "2.1.0"
+  sha256 arm:   "ed51b39e8526d5be5d55bfd5fd582f1cdc1aabd23aeb185ceee644377d6c2ccc",
+         intel: "e4a6c408388e1ddb8cb8a6ffcb9362016f2973d9a9cdbbf986e9d8f427a90b80"
 
   url "https://github.com/Peter11300/LyricsMarquee/releases/download/v#{version}/LyricsMarquee-#{version}-#{arch}.dmg"
   name "LyricsMarquee"
@@ -14,6 +14,8 @@ cask "lyricsmarquee" do
     url :url
     strategy :github_latest
   end
+
+  depends_on macos: :ventura
 
   app "LyricsMarquee.app"
 
