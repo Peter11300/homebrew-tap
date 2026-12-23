@@ -1,9 +1,9 @@
 cask "lyricsmarquee" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.2.0"
-  sha256 arm:   "84e770586998410dd7996f3126dfdc641a1cbfc8626c2263262f33e34f0f0eff",
-         intel: "cb1958b632f8dac1c22f23aef31f1837ed18cd0b2137a4ca7eebe72c32edd926"
+  version "2.3.0"
+  sha256 arm:   "3f253c47b3b891ec5a82bf653b105203c6f4fe55fe71dba370f9e05f79b7b5fd",
+         intel: "1ec6e4f55ad50093cf4383580cdacc2b4b25d3a04c33cd0377ca1f5cc3d00b9e"
 
   url "https://github.com/Peter11300/LyricsMarquee/releases/download/v#{version}/LyricsMarquee-#{version}-#{arch}.dmg"
   name "LyricsMarquee"
