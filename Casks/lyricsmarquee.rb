@@ -27,6 +27,6 @@ cask "lyricsmarquee" do
 
   caveats <<~EOS
     For precise browser sync and audio-based YouTube MV alignment on macOS, you can optionally install:
-      brew install media-control yt-dlp ffmpeg
+      brew install media-control yt-dlp
   EOS
 end
